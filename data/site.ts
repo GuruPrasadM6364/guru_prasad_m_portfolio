@@ -10,9 +10,9 @@ export const site = {
     "AIML undergraduate building practical machine learning and computer vision systems, with a strong base in Python and data analysis.",
 
   // Add your links here
-  github: "", // e.g. "https://github.com/your-username"
-  linkedin: "", // e.g. "https://www.linkedin.com/in/your-id"
-  email: "", // e.g. "you@example.com"
+  github: "https://github.com/GuruPrasadM6364",
+  linkedin: "https://www.linkedin.com/in/guru-prasad-m-275940330",
+  email: "gururprasad123@gmail.com",
   resume: "", // put your PDF at /public/resume.pdf, then set "/resume.pdf"
 };
 
@@ -48,7 +48,54 @@ export type Project = {
 //   github: "https://github.com/...",
 //   live: "https://...",
 // },
-export const projects: Project[] = [];
+export const projects: Project[] = [
+  {
+    title: "Autonomous AI Snake — A* Pathfinding & Explainable AI Engine",
+    description:
+      "Built a zero-input autonomous Snake engine powered by A* pathfinding (Manhattan & Euclidean heuristics) and BFS flood-fill spatial risk analysis.\n\n• Engineered a 6-tier decision hierarchy (Safe Path, Dead-End Avoidance, Tail Following, Open Space Priority, Survival Mode) to prevent self-trapping in dynamic grids.\n• Built a real-time Explainable AI decision log, live survival-probability analytics, and downloadable CSV telemetry in Streamlit.\n• Automated 24/7 cloud availability using a scheduled GitHub Actions + Playwright headless browser workflow.\n\nTech Stack: Python, Streamlit, A* Search, BFS Flood-Fill, GitHub Actions, Playwright",
+    image: "/projects/AI-miniproject.png",
+    tech: [
+      "Python",
+      "Artificial Intelligence (AI)",
+      "Pathfinding Algorithms",
+      "Streamlit",
+      "Data Visualization",
+    ],
+    github: "https://github.com/GuruPrasadM926/AI_Miniproject",
+    live: "https://aiminiproject.streamlit.app",
+  },
+  {
+    title: "FinBot — Real-Time AI Trading & Technical Analysis Assistant",
+    description:
+      "Developed a domain-restricted financial analysis chatbot combining live market data pipelines with Groq-hosted LLMs (Llama 3.3 70B, Mixtral 8x7B).\n\n• Built a cached yfinance data service and technical indicator engine computing RSI (14), MACD, Bollinger Bands, SMA (20/50/200), ATR, and Stochastic %K from historical OHLCV data.\n• Implemented regex + company-to-ticker entity extraction and query intent classification (Price, Technicals, Fundamentals, Options, Macro, Risk) to inject live context into LLM prompts.\n• Enforced strict system-level guardrails and built a live market overview dashboard (SPY, QQQ, DIA, VIX) in Streamlit.\n\nTech Stack: Python, Streamlit, Groq API, Llama 3.3 70B, yfinance, Pandas, NumPy",
+    image: "/projects/Ai-Finbot.png",
+    tech: [
+      "Python",
+      "Large Language Models (LLM)",
+      "Financial Analysis",
+      "Streamlit",
+      "Prompt Engineering",
+    ],
+    github:
+      "https://github.com/GuruPrasadM926/AI_CHATBOT-Finance-Trading-and-stock-market-",
+    live: "https://aitradingchatbot.streamlit.app",
+  },
+  {
+    title: "AI Hangman — Bayesian Inference & Explainable AI Agent",
+    description:
+      "Created an interactive reverse-Hangman game where an AI agent deduces user-selected secret words using Bayesian probability updates and real-time LLM reasoning.\n\n• Implemented a Bayesian posterior updating engine combining English letter-frequency priors with dynamic candidate filtering across a 1,000+ word categorized corpus.\n• Integrated Groq (Llama 3.3 70B) to generate concise, turn-by-turn natural language explanations alongside live top-10 posterior probability bar charts.\n• Designed a custom dark-terminal Streamlit interface with dynamic SVG rendering and a full statistical strategy log.\n\nTech Stack: Python, Streamlit, Bayesian Inference, Groq API, Llama 3.3 70B",
+    image: "/projects/AI-hangman.png",
+    tech: [
+      "Python",
+      "Statistical Modeling",
+      "Artificial Intelligence (AI)",
+      "Large Language Models (LLM)",
+      "Streamlit",
+    ],
+    github: "https://github.com/GuruPrasadM926/AI_HANGMAN",
+    live: "https://aihangman-project.streamlit.app",
+  },
+];
 
 export const coreSkills: { group: string; items: string[] }[] = [
   { group: "Languages", items: ["Python"] },

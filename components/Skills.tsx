@@ -1,7 +1,17 @@
+"use client";
+
+import { useState } from "react";
 import Section from "./Section";
 import { coreSkills, certificates } from "@/data/site";
 
+const INITIAL_CERTIFICATE_COUNT = 3;
+
 export default function Skills() {
+  const [showAllCertificates, setShowAllCertificates] = useState(false);
+  const visibleCertificates = showAllCertificates
+    ? certificates
+    : certificates.slice(0, INITIAL_CERTIFICATE_COUNT);
+
   return (
     <Section id="skills" title="Skills">
       <div className="grid gap-8 sm:grid-cols-2">
@@ -29,7 +39,7 @@ export default function Skills() {
         </p>
       ) : (
         <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {certificates.map((c) => (
+          {visibleCertificates.map((c) => (
             <figure
               key={c.title}
               className="overflow-hidden rounded-md border border-line bg-surface"
@@ -58,6 +68,18 @@ export default function Skills() {
               </figcaption>
             </figure>
           ))}
+        </div>
+      )}
+      {certificates.length > INITIAL_CERTIFICATE_COUNT && (
+        <div className="mt-8 flex justify-center">
+          <button
+            type="button"
+            onClick={() => setShowAllCertificates((current) => !current)}
+            className="rounded-md border border-line px-5 py-2.5 text-sm font-medium text-text transition-colors hover:border-accent hover:text-accent"
+            aria-expanded={showAllCertificates}
+          >
+            {showAllCertificates ? "Show fewer certificates" : "Show more certificates"}
+          </button>
         </div>
       )}
     </Section>
