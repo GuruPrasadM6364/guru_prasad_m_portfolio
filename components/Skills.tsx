@@ -55,6 +55,7 @@ export default function Skills() {
               <figcaption className="p-4">
                 <p className="text-sm font-medium text-text">{c.title}</p>
                 <p className="mt-1 text-sm text-muted">{c.issuer}</p>
+                {c.issued && <p className="mt-1 text-xs text-muted">Issued {c.issued}</p>}
                 {c.link && (
                   <a
                     href={c.link}

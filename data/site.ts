@@ -98,39 +98,98 @@ export const projects: Project[] = [
 ];
 
 export const coreSkills: { group: string; items: string[] }[] = [
-  { group: "Languages", items: ["Python"] },
-  { group: "Machine Learning", items: ["Machine Learning"] },
-  { group: "Computer Vision", items: ["Computer Vision"] },
-  { group: "Data", items: ["Data Analysis"] },
+  { group: "Languages", items: ["Python","React","FastAPI"] },
+  {
+    group: "AI & Machine Learning",
+    items: [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Deep Learning",
+      "Natural Language Processing",
+      "AI Fluency",
+      "Anthropic Claude",
+    ],
+  },
+  { group: "Computer Vision", items: ["Computer Vision", "OpenCV"] },
+  {
+    group: "Data & Automation",
+    items: ["Data Analysis", "Data Science", "Data Visualization", "Robotic Process Automation"],
+  },
 ];
 
 export type Certificate = {
   title: string;
   issuer: string;
+  issued?: string;
   image?: string; // e.g. "/certificates/python.png"
   link?: string; // verification link, if any
 };
 
 export const certificates: Certificate[] = [
   {
-    title: "Intro to Machine Learning",
-    issuer: "Kaggle",
-    link: "https://www.kaggle.com/learn/certification/guruprasadm6364/intro-to-machine-learning",
+    title: "Claude Academy: AI Fluency: Framework and foundations",
+    issuer: "Anthropic",
+    issued: "Dec 2026",
+    link: "https://academy.claude.com/verify/4b7954fc84a3b1f999f94c5e254d0fa6",
+  },
+  {
+    title: "EY–Microsoft AI Skills Passport",
+    issuer: "EY",
+    issued: "Nov 2026",
+    link: "https://drive.google.com/file/d/11tg6nWgjDheU_bkmZRf6k23ZgR52IJik/view?usp=drivesdk",
   },
   {
     title: "FREE OpenCV Bootcamp",
     issuer: "OpenCV University",
-    link: "https://www.linkedin.com/feed/update/urn:li:activity:7506718085643522049/",
+    issued: "Sep 2026",
+    link: "https://courses.opencv.org/certificates/1014b77edfdb48929f88250c0d1202ce",
   },
   {
-    title: "Introduction to Robotic Process Automation",
+    title: "Introduction to Robotic Process Automation (RPA)",
     issuer: "Infosys Springboard",
+    issued: "Mar 2026",
     link: "https://www.linkedin.com/feed/update/urn:li:activity:7436061541696774144/",
   },
   {
     title: "Computer Vision 101",
     issuer: "Infosys Springboard",
+    issued: "Mar 2026",
     link: "https://www.linkedin.com/feed/update/urn:li:activity:7436061037591941120/",
+  },
+  {
+    title: "Introduction to Natural Language Processing",
+    issuer: "Infosys Springboard",
+    issued: "Mar 2026",
+    link: "https://www.linkedin.com/in/guru-prasad-m-275940330/overlay/Certifications/1041124315/treasury/?profileId=ACoAAFNusXkBrfq6C9Qbo2WXiQMx66HNOXd6uIg",
+  },
+  {
+    title: "Introduction to Deep Learning",
+    issuer: "Infosys Springboard",
+    issued: "Mar 2026",
+    link: "https://www.linkedin.com/in/guru-prasad-m-275940330/overlay/Certifications/955120421/treasury/?profileId=ACoAAFNusXkBrfq6C9Qbo2WXiQMx66HNOXd6uIg",
+  },
+  {
+    title: "Introduction to Artificial Intelligence",
+    issuer: "Infosys Springboard",
+    issued: "Mar 2026",
+    link: "https://www.linkedin.com/in/guru-prasad-m-275940330/overlay/Certifications/873390027/treasury/?profileId=ACoAAFNusXkBrfq6C9Qbo2WXiQMx66HNOXd6uIg",
+  },
+  {
+    title: "Introduction to Data Science",
+    issuer: "Infosys Springboard",
+    issued: "Mar 2026",
+    link: "https://www.linkedin.com/in/guru-prasad-m-275940330/overlay/Certifications/872916254/treasury/?profileId=ACoAAFNusXkBrfq6C9Qbo2WXiQMx66HNOXd6uIg",
+  },
+  {
+    title: "Artificial Intelligence Foundations: Machine Learning",
+    issuer: "LinkedIn",
+    issued: "Oct 2025",
+    link: "https://www.linkedin.com/learning/certificates/c7b42a24956ebf2bc67b915de2fef695a85caa27f4328e3318d7d209d46d4679/",
+  },
+  {
+    title: "Intro to Machine Learning",
+    issuer: "Kaggle",
+    link: "https://www.kaggle.com/learn/certification/guruprasadm6364/intro-to-machine-learning",
   },
   {
     title: "Certificate of Recognition — Outstanding Technical Performance",
