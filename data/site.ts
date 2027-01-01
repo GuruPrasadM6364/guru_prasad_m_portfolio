@@ -204,6 +204,15 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
-    title: "Winner, 36-hour national-level hackathon",
+    title: "5th Place, MindSprint 2K25",
+    detail:
+      "Awarded ₹3,000 for a blood donor and volunteer connection application. Served as the backend engineer. Held in PSCMR college of Engineering and TechnologyVijayawada, Andhra Pradesh.",
+    year: "December 2025",
+  },
+  {
+    title: "1st Place, Thinkathon",
+    detail:
+      "Won ₹2,000 at Nitte Meenakshi Institute of Technology, Bengaluru, for problem-solving, creativity, and quick thinking.",
+    year: "February 2026",
   },
 ];
