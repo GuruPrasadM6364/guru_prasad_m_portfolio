@@ -62,7 +62,7 @@ export default function Skills() {
                     rel="noreferrer"
                     className="mt-3 inline-block text-sm text-accent hover:underline"
                   >
-                    Verify certificate
+                    View certificate
                   </a>
                 )}
               </figcaption>

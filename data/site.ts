@@ -111,8 +111,33 @@ export type Certificate = {
   link?: string; // verification link, if any
 };
 
-// Add certificates here, with the image saved in /public/certificates
-export const certificates: Certificate[] = [];
+export const certificates: Certificate[] = [
+  {
+    title: "Intro to Machine Learning",
+    issuer: "Kaggle",
+    link: "https://www.kaggle.com/learn/certification/guruprasadm6364/intro-to-machine-learning",
+  },
+  {
+    title: "FREE OpenCV Bootcamp",
+    issuer: "OpenCV University",
+    link: "https://www.linkedin.com/feed/update/urn:li:activity:7506718085643522049/",
+  },
+  {
+    title: "Introduction to Robotic Process Automation",
+    issuer: "Infosys Springboard",
+    link: "https://www.linkedin.com/feed/update/urn:li:activity:7436061541696774144/",
+  },
+  {
+    title: "Computer Vision 101",
+    issuer: "Infosys Springboard",
+    link: "https://www.linkedin.com/feed/update/urn:li:activity:7436061037591941120/",
+  },
+  {
+    title: "Certificate of Recognition — Outstanding Technical Performance",
+    issuer: "Acharya Institute of Technology",
+    link: "https://www.linkedin.com/feed/update/urn:li:activity:7516514770653503488/",
+  },
+];
 
 export type Achievement = {
   title: string;
