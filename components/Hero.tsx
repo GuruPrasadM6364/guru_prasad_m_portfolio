@@ -9,11 +9,15 @@ const btnSecondary =
 export default function Hero() {
   const { education } = about;
   return (
-    <section id="top">
-      <div className="mx-auto max-w-5xl px-6 pb-20 pt-20 md:pb-28 md:pt-28">
+    <section id="top" className="hero-glow">
+      <div className="mx-auto max-w-5xl px-6 pb-16 pt-16 md:pb-24 md:pt-24">
         <div className="grid items-center gap-10 md:grid-cols-[minmax(0,1fr)_18rem] md:gap-14">
           <div>
-            <h1 className="font-serif text-5xl font-bold leading-[1.1] tracking-tight text-text md:text-7xl">
+            <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 px-3 py-1.5 text-[10px] font-medium uppercase tracking-[0.14em] text-muted sm:text-xs">
+              <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
+              AI &amp; Machine Learning
+            </p>
+            <h1 className="font-serif text-4xl font-bold leading-[1.1] tracking-tight text-text sm:text-6xl xl:text-7xl">
               {site.name}
             </h1>
             <p className="mt-4 font-serif text-xl text-accent md:text-2xl">
@@ -47,7 +51,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="relative mx-auto aspect-[4/5] w-full max-w-xs overflow-hidden rounded-2xl border border-line bg-surface shadow-xl md:max-w-none">
+          <div className="relative mx-auto aspect-[4/5] w-full max-w-xs overflow-hidden rounded-[1.75rem] border border-line bg-surface shadow-2xl shadow-black/30 ring-1 ring-accent/10 md:max-w-none">
             <Image
               src="/profile.png"
               alt={`${site.name} portrait`}
@@ -56,23 +60,27 @@ export default function Hero() {
               sizes="(min-width: 768px) 288px, (min-width: 640px) 320px, 256px"
               className="object-cover"
             />
+            <div className="absolute inset-x-4 bottom-4 flex items-center gap-3 rounded-xl border border-white/10 bg-ink/80 px-4 py-3 backdrop-blur">
+              <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
+              <span className="text-sm font-medium text-text">AI &amp; Machine Learning</span>
+            </div>
           </div>
         </div>
 
-        <dl className="mt-14 grid max-w-2xl grid-cols-1 gap-6 border-t border-line pt-8 sm:grid-cols-3">
-          <div>
-            <dt className="text-sm text-muted">College</dt>
-            <dd className="mt-1 text-sm font-medium text-text">{education.institution}</dd>
+        <dl className="mt-12 grid grid-cols-1 gap-3 border-t border-line/80 pt-8 sm:grid-cols-3">
+          <div className="rounded-xl border border-line/80 bg-surface/50 p-4">
+            <dt className="text-xs font-medium uppercase tracking-wider text-muted">College</dt>
+            <dd className="mt-2 text-sm font-medium leading-relaxed text-text">{education.institution}</dd>
           </div>
-          <div>
-            <dt className="text-sm text-muted">Branch and batch</dt>
-            <dd className="mt-1 text-sm font-medium text-text">AIML, {education.graduation}</dd>
+          <div className="rounded-xl border border-line/80 bg-surface/50 p-4">
+            <dt className="text-xs font-medium uppercase tracking-wider text-muted">Branch and batch</dt>
+            <dd className="mt-2 text-sm font-medium text-text">AIML, {education.graduation}</dd>
           </div>
-          <div>
-            <dt className="text-sm text-muted">CGPA</dt>
-            <dd className="mt-1 text-sm font-medium text-text">
+          <div className="rounded-xl border border-line/80 bg-surface/50 p-4">
+            <dt className="text-xs font-medium uppercase tracking-wider text-muted">CGPA</dt>
+            <dd className="mt-2 text-lg font-semibold text-text">
               {education.cgpa}
-              <span className="font-normal text-muted"> ({education.cgpaNote})</span>
+              <span className="ml-1 text-xs font-normal text-muted">({education.cgpaNote})</span>
             </dd>
           </div>
         </dl>

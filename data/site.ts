@@ -98,15 +98,13 @@ export const projects: Project[] = [
 ];
 
 export const coreSkills: { group: string; items: string[] }[] = [
-  { group: "Languages", items: ["Python","React","FastAPI"] },
+  { group: "Languages & Frameworks", items: ["Python","Java","React","FastAPI"] },
   {
     group: "AI & Machine Learning",
     items: [
-      "Artificial Intelligence",
       "Machine Learning",
       "Deep Learning",
       "Natural Language Processing",
-      "AI Fluency",
       "Anthropic Claude",
     ],
   },

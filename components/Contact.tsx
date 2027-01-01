@@ -10,21 +10,22 @@ export default function Contact() {
 
   return (
     <Section id="contact" title="Contact">
-      <p className="max-w-prose leading-relaxed text-muted">
-        I am open to AI Engineer roles and related opportunities. You are welcome to reach out.
-      </p>
+      <div className="rounded-2xl border border-line bg-surface/60 p-6 sm:p-8">
+        <p className="max-w-prose text-base leading-8 text-muted">
+          I am open to AI Engineer roles and related opportunities. You are welcome to reach out.
+        </p>
       {items.length === 0 ? (
         <p className="mt-6 text-muted">Contact details will be added soon.</p>
       ) : (
-        <ul className="mt-8 space-y-3">
+        <ul className="mt-6 grid gap-3 sm:grid-cols-2">
           {items.map((i) => (
-            <li key={i.label} className="flex gap-4 text-sm">
-              <span className="w-20 text-muted">{i.label}</span>
+            <li key={i.label} className="rounded-xl border border-line/80 bg-ink/50 p-4">
+              <span className="block text-xs font-medium uppercase tracking-wider text-muted">{i.label}</span>
               <a
                 href={i.href}
                 target={i.label === "Email" ? undefined : "_blank"}
                 rel="noreferrer"
-                className="break-all text-accent hover:underline"
+                className="mt-2 inline-block break-all text-sm font-medium text-text transition-colors hover:text-accent"
               >
                 {i.value.replace(/^https?:\/\//, "")}
               </a>
@@ -32,6 +33,7 @@ export default function Contact() {
           ))}
         </ul>
       )}
+      </div>
     </Section>
   );
 }

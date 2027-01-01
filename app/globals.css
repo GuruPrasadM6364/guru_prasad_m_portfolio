@@ -27,3 +27,11 @@ body {
 ::selection {
   background: #7ba3d140;
 }
+
+.hero-glow {
+  background-image: radial-gradient(
+    ellipse at 78% 34%,
+    rgba(123, 163, 209, 0.1),
+    transparent 34rem
+  );
+}
